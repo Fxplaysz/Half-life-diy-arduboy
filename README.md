@@ -81,6 +81,8 @@ The SMD version is a little slimmer then the flash module version but its hard t
 
 Anyone Interested in building it can check my [BOM list](https://github.com/Fxplaysz/Half-life-diy-arduboy/blob/main/BOM.md). Feel free to ask questions.
 Have fun everyone!
+# Important information for the BOM
+Robu only allows customers to buy items which are ≥₹10 thats the reason some of the items in the BOM have high quantity to reach the limit.
 
 This is the BOM list 
 # DIY arduboy – bill of materials ( Flash Module Version )
