@@ -129,29 +129,28 @@ $5.72 left of the tier's funding.
 
 | Part | What it's for | Qty | Unit | Total | Vendor |
 | --- | --- | --- | --- | --- | --- |
-| [Female header pins](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) | To connect the OLED display and Arduino Pro Micro with the components | 5 | $0.20 | $1.00 | [Robu.in](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) |
 | [SMD Tactile Switches](https://robu.in/product/1-month-warranty-1138/) | The buttons of my DIY Arduboy | 7 | $0.12 | $0.84 | [Robu.in](https://robu.in/product/1-month-warranty-1138/) |
 | [W25Q128JVSIQ SMD Flash Chip (SOIC-8)](https://robu.in/product/w25q128jvsiq-winbond-electronics-serial-nor-flash-memory-dual-quad-spi-3v-128mbit-133mhz-8pin-soic/) | The 16MB SMD flash chip to hold games on the SMD version of my DIY Arduboy | 1 | $3.31 | $3.31 | [Robu.in](https://robu.in/product/w25q128jvsiq-winbond-electronics-serial-nor-flash-memory-dual-quad-spi-3v-128mbit-133mhz-8pin-soic/) |
 | [USB ASP](https://robu.in/product/usbasp-avr-programming-device-for-atmel-proccessors/) | For programming and flashing the bootloader of the Arduino Pro Micro | 1 | $2.06 | $2.06 | [Robu.in](https://robu.in/product/usbasp-avr-programming-device-for-atmel-proccessors/) |
 | [Male header pins](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/) | To make the pinouts for the battery connector and other connectors | 2 | $0.09 | $0.18 | [Robu.in](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/) |
-| [1k ohm resistor](https://quartzcomponents.com/products/1k-ohm-1-4-watt-resistor-with-1-tolerance-pack-of-10?variant=35648501383321&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic) | To make the CS driver circuit (connecting resistor to BC557) | 1 | $0.10 | $0.10 | [quartzcomponents.com](https://quartzcomponents.com/products/1k-ohm-1-4-watt-resistor-with-1-tolerance-pack-of-10?variant=35648501383321&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic) |
+| [1k ohm resistor](https://robu.in/product/ntl-mcf-0-25w-1k-through-hole-resistor-1-kohm-mcf-series-250-mw-%c2%b1-5-axial-leaded-250-v/) | To make the CS driver circuit (connecting resistor to BC557) | 5 | $0.02 | $0.10 | [Robu.in](https://robu.in/product/ntl-mcf-0-25w-1k-through-hole-resistor-1-kohm-mcf-series-250-mw-%c2%b1-5-axial-leaded-250-v/) |
 | [5V boost module](https://robu.in/product/xl3608-boost-module-5v/) | To boost the voltage of the 3.7V batteries to power up my DIY Arduboy | 1 | $0.52 | $0.52 | [Robu.in](https://robu.in/product/xl3608-boost-module-5v/) |
-| [Slide switch](https://robu.in/product/slide-switch-sk-17b/) | Slide switch to turn off or on the DIY Arduboy | 5 | $0.04 | $0.20 | [Robu.in](https://robu.in/product/slide-switch-sk-17b/) |
+| [Slide switch](https://robu.in/product/slide-switch-sk-17b/) | Slide switch to turn off or on the DIY Arduboy | 1 | $0.04 | $0.04 | [Robu.in](https://robu.in/product/slide-switch-sk-17b/) |
 | [Passive buzzers](https://robu.in/product/1-month-warranty-1248/) | Buzzers to produce sound from my DIY Arduboy | 1 | $0.51 | $0.51 | [Robu.in](https://robu.in/product/1-month-warranty-1248/) |
 | [AVR ISP 10 Pin to 6 Pin Adapter Board](https://robu.in/product/avr-isp-10-pin-to-6-pin-adapter-board/) | Adapter for flashing the bootloader and programming | 1 | $0.30 | $0.30 | [Robu.in](https://robu.in/product/avr-isp-10-pin-to-6-pin-adapter-board/) |
 | [24AWG Single core teflon wire](https://robu.in/product/24awg-single-core-teflon-wire-red/) | For connecting passive components like the battery with the booster | 3 | $0.14 | $0.42 | [Robu.in](https://robu.in/product/24awg-single-core-teflon-wire-red/) |
 | [ArduboyFlashChipSMD](https://robu-prod-media.s3.ap-south-1.amazonaws.com/PCB/pcb_6aca6d7ae1b39_gerber_file.zip) | SMD PCB version of my DIY Arduboy | 5 | $1.86 | $9.30 | [Robu.in](https://robu-prod-media.s3.ap-south-1.amazonaws.com/PCB/pcb_6aca6d7ae1b39_gerber_file.zip) |
-| [0.96 OLED Display Module](https://robu.in/product/0-96-oled-display-module-spi-i2c-128x64-7-pin-blue/) | The main display of my DIY Arduboy to show the games | 1 | $2.47 | $2.47 | [Robu.in](https://robu.in/product/0-96-oled-display-module-spi-i2c-128x64-7-pin-blue/) |
+| [0.96 OLED Display Module](https://robu.in/product/0-96-oled-display-module-spi-i2c-128x64-7-pin-blue/) | The main display of my DIY Arduboy. It will display the games | 1 | $2.47 | $2.47 | [Robu.in](https://robu.in/product/0-96-oled-display-module-spi-i2c-128x64-7-pin-blue/) |
 | [10k resistor](https://robu.in/product/mfr-25frf52-10k-yageo-metal-film-resistors-10k%cf%89-250mw-%c2%b1100ppm-%e2%84%83-%c2%b11-plugind2-4xl6-3mm-through-hole-resistors-rohs/) | To protect the CS pin from 5V voltage | 5 | $0.03 | $0.15 | [Robu.in](https://robu.in/product/mfr-25frf52-10k-yageo-metal-film-resistors-10k%cf%89-250mw-%c2%b1100ppm-%e2%84%83-%c2%b11-plugind2-4xl6-3mm-through-hole-resistors-rohs/) |
-| [BC557 Transistor](https://robu.in/product/bc557-pnp-transistor-pack-of-20/) | To build the CS driver of my DIY Arduboy | 1 | $0.02 | $0.02 | [Robu.in](https://robu.in/product/bc557-pnp-transistor-pack-of-20/) |
-| [100nF capacitor](https://robu.in/product/100nf-50v-disc-capacitor/) | To smooth out and protect the flash chip from voltage spikes | 1 | $0.01 | $0.01 | [Robu.in](https://robu.in/product/100nf-50v-disc-capacitor/) |
-| [RGB SMD LED](https://robu.in/product/1-month-warranty-186/) | To display color lights for my DIY Arduboy | 1 | $0.05 | $0.05 | [Robu.in](https://robu.in/product/1-month-warranty-186/) |
+| [BC557 Transistor](https://robu.in/product/bc557range420-800-jiangsu-changjing-electronics-technology-co-ltd-50v-625mw-4202ma5v-100ma-pnp-to-92-3-bipolar-bjt-rohs/) | To build the CS driver of my DIY Arduboy | 4 | $0.03 | $0.12 | [Robu.in](https://robu.in/product/bc557range420-800-jiangsu-changjing-electronics-technology-co-ltd-50v-625mw-4202ma5v-100ma-pnp-to-92-3-bipolar-bjt-rohs/) |
+| [100nF capacitor](https://robu.in/product/100nf-50v-disc-capacitor/) | To smooth out and protect the flash chip from voltage spikes | 10 | $0.01 | $0.10 | [Robu.in](https://robu.in/product/100nf-50v-disc-capacitor/) |
+| [RGB SMD LED](https://robu.in/product/1-month-warranty-186/) | To display color lights for my DIY Arduboy | 2 | $0.05 | $0.10 | [Robu.in](https://robu.in/product/1-month-warranty-186/) |
 | [Arduino Pro Micro](https://robu.in/product/pro-micro-type-c-microcontroller-development-board-for-arduino/) | Main microcontroller responsible for running my DIY Arduboy | 1 | $5.57 | $5.57 | [Robu.in](https://robu.in/product/pro-micro-type-c-microcontroller-development-board-for-arduino/) |
 | [LiPo Battery](https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/) | Battery for the DIY Arduboy board | 1 | $3.55 | $3.55 | [Robu.in](https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/) |
-| **Parts subtotal** | — | — | — | **$30.56** | — |
-| **Tax & shipping** | — | — | — | **$2.53** | — |
-| **Total** | — | — | — | **$33.09** | — |
-
+| [Female header pin](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) | To connect the OLED display and Arduino Pro Micro with the components | 1 | $0.20 | $0.20 | [Robu.in](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) |
+| **Parts subtotal** | — | — | — | **$29.84** | — |
+| **Tax & shipping** | For the whole order | — | — | **$1.70** | — |
+| **Total** | — | — | — | **$31.54** | — |
 
 **Firmware Credit:** The test firmware used for this project is [Back to the Jungle](https://github.com/eried/ArduboyBackToTheJungle) created by **eried**.
 
