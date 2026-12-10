@@ -127,6 +127,7 @@ This is the BOM list
 $5.72 left of the tier's funding.
 
 
+
 # DIY Arduboy – Bill of Materials (SMD Flash Version)
 
 | Part | What it's for | Qty | Unit | Total | Vendor |
@@ -150,13 +151,13 @@ $5.72 left of the tier's funding.
 | [Arduino Pro Micro](https://robu.in/product/pro-micro-type-c-microcontroller-development-board-for-arduino/) | Main microcontroller responsible for running my DIY Arduboy | 1 | $5.57 | $5.57 | [Robu.in](https://robu.in/product/pro-micro-type-c-microcontroller-development-board-for-arduino/) |
 | [LiPo Battery](https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/) | Battery for the DIY Arduboy board | 1 | $3.55 | $3.55 | [Robu.in](https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/) |
 | [Female header pin](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) | To connect the OLED display and Arduino Pro Micro with the components | 1 | $0.20 | $0.20 | [Robu.in](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) |
-| **Parts subtotal** | — | — | — | **$29.84** | — |
+| [TP4056](https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/) | Battery charging for the DIY Arduboy board | 1 | $0.20 | $0.20 | [Robu.in](https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/) |
+| **Parts subtotal** | — | — | — | **$30.04** | — |
 | **Tax & shipping** | For the whole order | — | — | **$1.70** | — |
-| **Total** | — | — | — | **$31.54** | — |
+| **Total** | — | — | — | **$31.74** | — |
 # 
+
 **Firmware Credit:** The test firmware used for this project is [Back to the Jungle](https://github.com/eried/ArduboyBackToTheJungle) created by **eried**.
-
-
 
 * **Arduboy community:** https://community.arduboy.com/
 
