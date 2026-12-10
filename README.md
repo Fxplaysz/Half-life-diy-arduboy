@@ -125,12 +125,12 @@ This is the BOM list
 $5.72 left of the tier's funding.
 
 
-# DIY arduboy – bill of materials ( SMD Flash Version )
+# DIY Arduboy – Bill of Materials (SMD Flash Version)
 
 | Part | What it's for | Qty | Unit | Total | Vendor |
 | --- | --- | --- | --- | --- | --- |
 | [Female header pins](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) | To connect the OLED display and Arduino Pro Micro with the components | 5 | $0.20 | $1.00 | [Robu.in](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) |
-| [SMD Tactile Switches](https://robu.in/product/1-month-warranty-1138/) | The buttons of my DIY Arduboy | 7 | $0.12 | $2.40 | [Robu.in](https://robu.in/product/1-month-warranty-1138/) |
+| [SMD Tactile Switches](https://robu.in/product/1-month-warranty-1138/) | The buttons of my DIY Arduboy | 7 | $0.12 | $0.84 | [Robu.in](https://robu.in/product/1-month-warranty-1138/) |
 | [W25Q128JVSIQ SMD Flash Chip (SOIC-8)](https://robu.in/product/w25q128jvsiq-winbond-electronics-serial-nor-flash-memory-dual-quad-spi-3v-128mbit-133mhz-8pin-soic/) | The 16MB SMD flash chip to hold games on the SMD version of my DIY Arduboy | 1 | $3.31 | $3.31 | [Robu.in](https://robu.in/product/w25q128jvsiq-winbond-electronics-serial-nor-flash-memory-dual-quad-spi-3v-128mbit-133mhz-8pin-soic/) |
 | [USB ASP](https://robu.in/product/usbasp-avr-programming-device-for-atmel-proccessors/) | For programming and flashing the bootloader of the Arduino Pro Micro | 1 | $2.06 | $2.06 | [Robu.in](https://robu.in/product/usbasp-avr-programming-device-for-atmel-proccessors/) |
 | [Male header pins](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/) | To make the pinouts for the battery connector and other connectors | 2 | $0.09 | $0.18 | [Robu.in](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/) |
@@ -147,11 +147,10 @@ $5.72 left of the tier's funding.
 | [100nF capacitor](https://robu.in/product/100nf-50v-disc-capacitor/) | To smooth out and protect the flash chip from voltage spikes | 1 | $0.01 | $0.01 | [Robu.in](https://robu.in/product/100nf-50v-disc-capacitor/) |
 | [RGB SMD LED](https://robu.in/product/1-month-warranty-186/) | To display color lights for my DIY Arduboy | 1 | $0.05 | $0.05 | [Robu.in](https://robu.in/product/1-month-warranty-186/) |
 | [Arduino Pro Micro](https://robu.in/product/pro-micro-type-c-microcontroller-development-board-for-arduino/) | Main microcontroller responsible for running my DIY Arduboy | 1 | $5.57 | $5.57 | [Robu.in](https://robu.in/product/pro-micro-type-c-microcontroller-development-board-for-arduino/) |
-| **Parts subtotal** | — | — | — | **$28.57** | — |
+| [LiPo Battery](https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/) | Battery for the DIY Arduboy board | 1 | $3.55 | $3.55 | [Robu.in](https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/) |
+| **Parts subtotal** | — | — | — | **$30.56** | — |
 | **Tax & shipping** | — | — | — | **$2.53** | — |
-| **Total** | — | — | — | **$31.1** | — |
-
----
+| **Total** | — | — | — | **$33.09** | — |
 
 
 **Firmware Credit:** The test firmware used for this project is [Back to the Jungle](https://github.com/eried/ArduboyBackToTheJungle) created by **eried**.
