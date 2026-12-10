@@ -151,7 +151,7 @@ $5.72 left of the tier's funding.
 | **Parts subtotal** | — | — | — | **$29.84** | — |
 | **Tax & shipping** | For the whole order | — | — | **$1.70** | — |
 | **Total** | — | — | — | **$31.54** | — |
-
+# 
 **Firmware Credit:** The test firmware used for this project is [Back to the Jungle](https://github.com/eried/ArduboyBackToTheJungle) created by **eried**.
 
 
