@@ -6,11 +6,11 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmuv6l7gq0e3701smizq8m7ku)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> hello guys. im going to be making a diy arduboy. it will have a flashcart, and rgb led. I have made two boards. one with flash module and one with smd chip
+> Hello guys. im going to be making a diy arduboy. it will have a flashcart, and rgb led. I have made two boards. one with flash module and one with smd chip. I am only funding for the Flash module version pcb and components.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 2 | 14.26h | 3 |
+| Week 1 | Tier 1 | 14.26h | 3 |
 
 ## Contents
 
