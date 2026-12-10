@@ -22,8 +22,8 @@ I made it in 2 days in the span of 5 hours in the 2 days.
 
   - *More detailed instructions will be uploaded later*
 # Difference between SMD flash and flash module version
-The main differences between the two version is that in the Flash module version you will be able to easily solder or attach a W25Q128  Flash Storage Module without having to solder the SMD flash chip as it is the SMD flash module version. 
-The flash module is easy for soldering as most of the components are through-hole components. Same case for the SMD flash version excluding the SMD flash chip.
+* The main differences between the two version is that in the Flash module version you will be able to easily solder or attach a W25Q128  Flash Storage Module without having to solder the SMD flash chip as it is the SMD flash module version. 
+* The flash module is easy for soldering as most of the components are through-hole components. Same case for the SMD flash version excluding the SMD flash chip.
 
 # Photos
 These are some of the photos of my PCBs.
