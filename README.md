@@ -79,7 +79,7 @@ The flash module version supports the addition of a flash module instead of usin
 
 The SMD version is a little slimmer then the flash module version but its hard to solder without hot air gun. So the choice is yours to build. 
 
-Anyone Interested in building it can check my [BOM list](https://github.com/Fxplaysz/Half-life-diy-arduboy/blob/main/BOM.md). Feel free to ask questions.
+Anyone Interested in building it can check my [BOM list](https://github.com/Fxplaysz/Half-life-diy-arduboy/blob/main/README.md#diy-arduboy--bill-of-materials-flash-module-version). Feel free to ask questions.
 Have fun everyone!
 # Important information for the BOM
 Robu only allows customers to buy items which are ≥₹10 thats the reason some of the items in the BOM have high quantity to reach the limit.
@@ -111,8 +111,8 @@ This is the BOM list:
 | [Female header pin](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) | To connect the OLED display and Arduino Pro Micro with the components | 1 | $0.20 | $0.20 | [Robu.in](https://robu.in/product/fh2-54-09-10pzd-xunpu-plugin1x10-pin-2-54mm-female-headers-rohs/) |
 | [TP4056](https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/) | Battery charging for the DIY Arduboy board | 1 | $0.20 | $0.20 | [Robu.in](https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/) |
 | **Parts subtotal** | — | — | — | **$28.32** | — |
-| **Tax & shipping** | For the whole order | — | — | **$1.70** | — |
-| **Total** | — | — | — | **$30.02** | — |
+| **Tax & shipping** | For the whole order | — | — | **$2.24** | — |
+| **Total** | — | — | — | **$30.56** | — |
 
 
 
